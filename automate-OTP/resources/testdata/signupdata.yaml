@@ -1,0 +1,8 @@
+emailsignup: pucycat2528@gmail.com
+firstName : อาทิตย์
+lastName : สาดส่อง
+telephone : 0839790037
+new_password: Abcd12345
+confirm_password : Abcd12345
+
+expected_message: "ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์"

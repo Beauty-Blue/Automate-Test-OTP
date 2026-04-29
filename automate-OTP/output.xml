@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1.1 (Python 3.13.1 on win32)" generated="2025-07-01T14:31:03.641217" rpa="false" schemaversion="5">
+<suite id="s1" name="LoginTestcases" source="C:\Users\YourName\Desktop\React\QA\automated\automated test\automate-future-skill\testcases\LoginTestcases.robot">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2025-07-01T14:31:04.222946" level="INFO">Opening browser 'chrome' to base url 'https://futureskill.co/'.</msg>
+<arg>${baseUrl}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-01T14:31:04.222594" elapsed="33.471534"/>
+</kw>
+<test id="s1-t1" name="As a user, I want to login success with valid credential" line="13">
+<kw name="When user login to future skill platform with ${email} and ${valid_password}" owner="LoginPageKeywords" source_name="user login to future skill platform with ${username} and ${password}">
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:37.699273" level="INFO">Clicking element 'xpath=//button[text()="เข้าสู่ระบบ"]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:37.698852" elapsed="1.548552"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:37.697676" elapsed="1.549962"/>
+</kw>
+<arg>xpath=//button[text()="เข้าสู่ระบบ"]</arg>
+<status status="PASS" start="2025-07-01T14:31:37.696703" elapsed="1.551098"/>
+</kw>
+<kw name="Wait until element is ready then input text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:39.249469" level="INFO">Typing text 'Ab.stopbus+1@gmail.com' into text field 'name=email'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.249150" elapsed="0.279899"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.248820" elapsed="0.280385"/>
+</kw>
+<arg>name=email</arg>
+<arg>${username}</arg>
+<status status="PASS" start="2025-07-01T14:31:39.248153" elapsed="0.281172"/>
+</kw>
+<kw name="Wait until element is ready then input text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:39.530765" level="INFO">Typing text 'Password123!' into text field 'name=password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.530463" elapsed="0.111564"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.530187" elapsed="0.111968"/>
+</kw>
+<arg>name=password</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-07-01T14:31:39.529634" elapsed="0.112630"/>
+</kw>
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:39.643320" level="INFO">Clicking element 'xpath=//button[@type="submit" and text()="เข้าสู่ระบบ"]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.643104" elapsed="0.104190"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.642876" elapsed="0.104646"/>
+</kw>
+<arg>xpath=//button[@type="submit" and text()="เข้าสู่ระบบ"]</arg>
+<status status="PASS" start="2025-07-01T14:31:39.642523" elapsed="0.105188"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:37.695769" elapsed="2.052089"/>
+</kw>
+<kw name="Then future skill should display home page and display message as &quot;ดูรายละเอียดเพิ่มเติม&quot;" owner="HomePageKeywords" source_name="future skill should display home page and display message as &quot;${expected_message}&quot;">
+<kw name="Wait until page contains element then verify text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:40.287318" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-23.png"&gt;&lt;img src="selenium-screenshot-23.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-07-01T14:31:40.287516" level="FAIL">Page should have contained text 'ดูรายละเอียดเพิ่มเติม' but did not.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="FAIL" start="2025-07-01T14:31:39.751836" elapsed="0.607971">Page should have contained text 'ดูรายละเอียดเพิ่มเติม' but did not.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:44.191173" level="INFO">Current page contains text 'ดูรายละเอียดเพิ่มเติม'.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-07-01T14:31:42.361137" elapsed="1.830238"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Page Should Contain</arg>
+<arg>${expected_text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:39.751305" elapsed="4.440262"/>
+</kw>
+<arg>${expected_message}</arg>
+<status status="PASS" start="2025-07-01T14:31:39.750703" elapsed="4.441040"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:39.750046" elapsed="4.441826"/>
+</kw>
+<kw name="user logout from future skill platform" owner="HomePageKeywords" type="TEARDOWN">
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:44.194819" level="INFO">Clicking element 'xpath=//button[@aria-haspopup="menu"]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:44.194417" elapsed="0.350442"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:44.194004" elapsed="0.351133"/>
+</kw>
+<arg>xpath=//button[@aria-haspopup="menu"]</arg>
+<status status="PASS" start="2025-07-01T14:31:44.193378" elapsed="0.352002"/>
+</kw>
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:44.547540" level="INFO">Clicking element 'xpath=//div[contains(text(),"ออกจากระบบ")]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:44.547068" elapsed="1.863939"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:44.546516" elapsed="1.864694"/>
+</kw>
+<arg>xpath=//div[contains(text(),"ออกจากระบบ")]</arg>
+<status status="PASS" start="2025-07-01T14:31:44.545762" elapsed="1.865793"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:44.192724" elapsed="2.218931"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:37.694488" elapsed="8.717422"/>
+</test>
+<test id="s1-t2" name="As a user, I fail to login with invalid credential" line="18">
+<kw name="When user login to future skill platform with ${email} and ${invalid_password}" owner="LoginPageKeywords" source_name="user login to future skill platform with ${username} and ${password}">
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:46.414502" level="INFO">Clicking element 'xpath=//button[text()="เข้าสู่ระบบ"]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:46.414278" elapsed="0.998550"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:46.414047" elapsed="0.998983"/>
+</kw>
+<arg>xpath=//button[text()="เข้าสู่ระบบ"]</arg>
+<status status="PASS" start="2025-07-01T14:31:46.413758" elapsed="0.999515"/>
+</kw>
+<kw name="Wait until element is ready then input text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:47.416103" level="INFO">Typing text 'Ab.stopbus+1@gmail.com' into text field 'name=email'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.415050" elapsed="0.189035"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.414565" elapsed="0.189666"/>
+</kw>
+<arg>name=email</arg>
+<arg>${username}</arg>
+<status status="PASS" start="2025-07-01T14:31:47.413734" elapsed="0.190624"/>
+</kw>
+<kw name="Wait until element is ready then input text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:47.605580" level="INFO">Typing text 'Password456!' into text field 'name=password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.605297" elapsed="0.229982"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.605043" elapsed="0.230429"/>
+</kw>
+<arg>name=password</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-07-01T14:31:47.604607" elapsed="0.230972"/>
+</kw>
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:47.836719" level="INFO">Clicking element 'xpath=//button[@type="submit" and text()="เข้าสู่ระบบ"]'.</msg>
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.836491" elapsed="0.099750"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.836217" elapsed="0.100172"/>
+</kw>
+<arg>xpath=//button[@type="submit" and text()="เข้าสู่ระบบ"]</arg>
+<status status="PASS" start="2025-07-01T14:31:47.835813" elapsed="0.100683"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:46.413363" elapsed="1.523216"/>
+</kw>
+<kw name="Then future skill should display display validate login fail message as &quot;กรอกรหัสผ่านไม่ถูกต้อง&quot;" owner="LoginPageKeywords" source_name="future skill should display display validate login fail message as &quot;${expected_message}&quot;">
+<kw name="Wait until page contains element then verify text" owner="CommonKeywords">
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:49.468981" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-24.png"&gt;&lt;img src="selenium-screenshot-24.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-07-01T14:31:49.469305" level="FAIL">Page should have contained text 'กรอกรหัสผ่านไม่ถูกต้อง' but did not.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="FAIL" start="2025-07-01T14:31:47.938622" elapsed="1.532006">Page should have contained text 'กรอกรหัสผ่านไม่ถูกต้อง' but did not.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-07-01T14:31:51.484047" level="INFO">Current page contains text 'กรอกรหัสผ่านไม่ถูกต้อง'.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-07-01T14:31:51.472047" elapsed="0.012124"/>
+</kw>
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Page Should Contain</arg>
+<arg>${expected_text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-07-01T14:31:47.938359" elapsed="3.545915"/>
+</kw>
+<arg>${expected_message}</arg>
+<status status="PASS" start="2025-07-01T14:31:47.937847" elapsed="3.546525"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:47.937211" elapsed="3.547242"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:46.412783" elapsed="5.071997"/>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-07-01T14:31:51.485889" elapsed="2.716304"/>
+</kw>
+<status status="PASS" start="2025-07-01T14:31:03.643226" elapsed="50.559084"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="2" fail="0" skip="0" id="s1" name="LoginTestcases">LoginTestcases</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
